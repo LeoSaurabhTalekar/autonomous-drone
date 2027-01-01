@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>drone_comm_lab</name>
+  <version>0.1.0</version>
+  <description>Software-only ROS 2 communication and QoS lab for S1.06.</description>
+  <maintainer email="talekarsaurabh97@gmail.com">Saurabh Talekar</maintainer>
+  <license>Apache-2.0</license>
+  <depend>rclpy</depend>
+  <depend>rcl_interfaces</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>drone_lab_interfaces</depend>
+  <test_depend>action_msgs</test_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
